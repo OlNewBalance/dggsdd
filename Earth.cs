@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Earth : MonoBehaviour
 {
-    public float speed;
+    [SerializeField] private float speed;
     void Update()
     {
         transform.Rotate(Vector3.up, Time.deltaTime * speed);
