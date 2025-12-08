@@ -12,12 +12,12 @@ public class Moon : MonoBehaviour
     private Transform toPoint;
     private float t = 0f;
     
-    public float rotationSpeed;
-    public float flySpeed;
-    public Transform PointA;
-    public Transform PointB;
-    public Transform PointC;
-    public Transform PointD;
+    [SerializeField] private float rotationSpeed;
+    [SerializeField] private float flySpeed;
+    [SerializeField] private Transform PointA;
+    [SerializeField] private Transform PointB;
+    [SerializeField] private Transform PointC;
+    [SerializeField] private Transform PointD;
 
     void Start()
     {
