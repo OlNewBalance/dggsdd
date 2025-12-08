@@ -2,9 +2,9 @@ using UnityEngine;
 
 public class Sphere : MonoBehaviour
 {
-    public Transform Point1;
-    public Transform Point2;
-    public float Speed = 1f;
+    [SerializeField] private Transform Point1;
+    [SerializeField] private Transform Point2;
+    [SerializeField] private float Speed = 1f;
 
     private float t = 0f;
     private bool movingForward = true;
