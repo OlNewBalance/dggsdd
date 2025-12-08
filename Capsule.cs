@@ -2,9 +2,9 @@ using UnityEngine;
 
 public class Capsule : MonoBehaviour
 {
-    public float Speed = 2f;
-    public Vector3 MinScale = Vector3.one;
-    public Vector3 MaxScale = new Vector3(2f, 2f, 2f);
+    [SerializeField] private  float Speed = 2f;
+    [SerializeField] private  Vector3 MinScale = Vector3.one;
+    [SerializeField] private  Vector3 MaxScale = new Vector3(2f, 2f, 2f);
 
     void Update()
     {
